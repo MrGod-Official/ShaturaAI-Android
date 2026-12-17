@@ -1,0 +1,16 @@
+# Gradle
+.gradle/
+build/
+app/build/
+capture/
+local.properties
+
+# Android Studio / IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Прочее
+*.log
+.DS_Store
